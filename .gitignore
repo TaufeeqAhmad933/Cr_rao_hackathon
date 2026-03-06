@@ -1,0 +1,14 @@
+# Virtual environment
+av_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs
+outputs/
+extracted_audio/
+extracted_frames/
+
+# Videos
+input_videos/
